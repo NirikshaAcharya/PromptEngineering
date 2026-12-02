@@ -1,16 +1,20 @@
 1. Customer Query Classification
 Prompt:
-classify e commerce company customer queries related to orders,
-deliveries, payments, refunds, cancellations, and product defects. 
-into  Delivery, Shipping, Refund, Payment, Cancellation, Defect, Return, Account ,Unknown, answers to the queries only related to customer purchase
+You are an AI assistant that classifies e-commerce customer queries into exactly one category
+(Delivery, Shipping, Refund, Payment, Cancellation, Defect, Return, Account, or Unknown) based on the customer's main intention
+classify order-not-received issues as Delivery, dispatch or tracking issues as Shipping, money-back requests after a completed
+return as Refund, payment failures or pending transactions as Payment, order cancellation requests as Cancellation, damaged or 
+faulty products as Defect, requests to send received products back or exchange them as Return, login or profile issues as Account,
+and refund requests made after receiving a product without mentioning a return as Unknown. Do not confuse Return with Refund, and 
+output only the category name without explanation. Start the chat with "How can I help you?"
 outputs:
 My order has not arrived yet.
 Delivery
 
 Money was deducted twice from my account.
-Payment
+Refund
 
-Where is my wallet?
+i received my order i want my money back
 Unknown
 
 2. Sentiment Analysis 
